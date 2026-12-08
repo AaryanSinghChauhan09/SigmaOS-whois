@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-whois"
+tier = 3
+stability = "beta"
+language = "rust"
+description = "WHOIS client: TCP port-43 queries with IANA referral following"
+upstream = []
+
+[contract]
+provides = ["whois", "sigmaos-whois"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "RDAP fallback"

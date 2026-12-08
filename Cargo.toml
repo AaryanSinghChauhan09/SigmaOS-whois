@@ -1,0 +1,18 @@
+[package]
+name = "SigmaOS-whois"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "WHOIS client: TCP port-43 queries with IANA referral following"
+
+[lib]
+name = "sigmaos_whois"
+path = "src/lib.rs"
+
+[[bin]]
+name = "whois"
+path = "src/main.rs"
+
+[dependencies]
+
+[workspace]
