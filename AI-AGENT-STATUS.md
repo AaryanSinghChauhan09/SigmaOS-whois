@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~267 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (2026-12-08)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore: complete component contract files (LICENSE/README/AGENTS/CHANGELOG/tools-sigmaos.sh) (2026-12-11)
+- **Working tree:** clean
 
 ## Connection status
 
