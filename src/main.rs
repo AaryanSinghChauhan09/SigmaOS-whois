@@ -5,9 +5,16 @@ use std::env;
 use std::process::ExitCode;
 use std::time::Duration;
 
+const USAGE: &str = "usage: whois [--server HOST] [-s HOST] [-f FIELD] name\n       whois --server HOST name\n       whois -f FIELD name   (print single field)";
+
 fn usage() -> ! {
-    eprintln!("usage: whois [--server HOST] [-s HOST] [-f FIELD] name\n       whois --server HOST name\n       whois -f FIELD name   (print single field)");
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
@@ -17,7 +24,7 @@ fn main() -> ExitCode {
     let mut args = env::args().skip(1).peekable();
     while let Some(a) = args.next() {
         match a.as_str() {
-            "-h" | "--help" => usage(),
+            "-h" | "--help" => help(),
             "--server" => server = args.next(),
             "-s" => server = args.next(),
             "-f" => field = args.next(),
