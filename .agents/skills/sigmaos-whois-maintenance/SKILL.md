@@ -1,6 +1,6 @@
 ---
 name: sigmaos-whois-maintenance
-description: Maintain SigmaOS-whois (system): WHOIS client: TCP port-43 queries with IANA referral following
+description: "Maintain SigmaOS-whois (system): WHOIS client: TCP port-43 queries with IANA referral following"
 ---
 
 # SigmaOS-whois Maintenance & Parity Skill
