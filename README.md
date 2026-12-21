@@ -6,6 +6,14 @@
 - **Tests:** `tests/` present
 - **Provides:** `whois`, `sigmaos-whois`
 
+## CLI
+
+```
+usage: whois [--server HOST] [-s HOST] [-f FIELD] name
+       whois --server HOST name
+       whois -f FIELD name   (print single field)
+```
+
 ## Next milestone
 
 RDAP fallback
