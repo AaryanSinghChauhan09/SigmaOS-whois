@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-whois` code, tests, manifests, or doc
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 3 |
 | **Provides** | "whois", "sigmaos-whois" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Implemented
+- **Test Evidence:** cargo test
+- **Next Milestone:** RDAP fallback
+- **CI Workflows:** component-ci.yml
+- **Git State:** `main` @ c320d86; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
