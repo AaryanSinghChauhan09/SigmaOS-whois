@@ -6,7 +6,7 @@ WHOIS client: TCP port-43 queries with IANA referral following
 
 SigmaOS-whois is a SigmaOS component. **Language:** rust · **Tier:** 3 · **Stability:** beta
 
-**Provides:** `whois` `sigmaos-whois`
+**Provides:** `whois`, `sigmaos-whois`
 
 **Depends on:** (none)
 
