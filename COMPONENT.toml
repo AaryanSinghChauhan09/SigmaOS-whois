@@ -4,6 +4,7 @@ tier = 3
 stability = "beta"
 language = "rust"
 description = "WHOIS client: TCP port-43 queries with IANA referral following"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
