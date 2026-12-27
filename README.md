@@ -3,7 +3,7 @@
 - **Description:** WHOIS client: TCP port-43 queries with IANA referral following
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~274 non-empty LOC
-- **Tests:** `tests/` present
+- **Tests:** inline/unit tests detected
 - **Provides:** `whois`, `sigmaos-whois`
 
 ## CLI
