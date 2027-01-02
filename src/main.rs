@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! whois — WHOIS client CLI.
 
 use sigmaos_whois::{parse_fields, whois_opts, WhoisError};
