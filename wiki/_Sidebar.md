@@ -1,6 +1,7 @@
 ## SigmaOS-whois
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-whois — Development Plan
 - [whois_Wiki](whois_Wiki.md) — SigmaOS-whois Component Wiki
 
 ## Fleet
